@@ -1,2 +1,2 @@
 # Welcome to Turber'github wiki!
-### For more info, check out: [docs.theres.site](docs.theres.site)
+### For more info, check out: [docs.theres.site](https://docs.theres.site/)
